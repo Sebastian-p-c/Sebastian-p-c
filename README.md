@@ -13,18 +13,18 @@
   <a href="https://sebastian-p-c.github.io/#trayectoria">Trayectoria</a>
 </p>
 
-Estoy terminando **Ingeniería Informática en Duoc UC**, sede San Joaquín. Me interesa cómo se conectan el software y el mundo físico. Con mi equipo diseñé un medidor de agua conectado a la nube. En CTF Llaitún desarrollé escenarios para practicar ciberseguridad industrial.
+Estoy terminando **Ingeniería Informática en Duoc UC**, sede San Joaquín. Me interesa cómo se conectan el software y el mundo físico. En CTF Llaitún diseñé escenarios para practicar ciberseguridad industrial con controladores y redes virtuales.
 
 ## Proyectos
 
 <table>
 <tr>
-<td width="32%"><a href="https://sebastian-p-c.github.io/#nmap-pretty"><picture><source media="(max-width: 580px)" srcset="./assets/network-m.webp" /><img src="./assets/network.webp" width="100%" alt="Abrir la ficha de nmap-pretty" /></picture></a></td>
-<td><a href="https://sebastian-p-c.github.io/#nmap-pretty"><strong>nmap-pretty</strong></a><br />Ordena los resultados de Nmap por puerto y servicio y los exporta a JSON.<br /><a href="https://github.com/Sebastian-p-c/nmap-pretty">Ver código Bash</a></td>
+<td width="32%"><a href="https://sebastian-p-c.github.io/#medidor-iot"><picture><source media="(max-width: 580px)" srcset="./assets/cloud-m.webp" /><img src="./assets/cloud.webp" width="100%" alt="Abrir la ficha del medidor de agua" /></picture></a></td>
+<td><a href="https://sebastian-p-c.github.io/#medidor-iot"><strong>Medidor de agua IoT</strong></a><br /><strong>Primer lugar en Innovación Entel 5G.</strong> Con mi equipo usamos una ESP32-CAM y AWS para leer el consumo a distancia.</td>
 </tr>
 <tr>
-<td width="32%"><a href="https://sebastian-p-c.github.io/#medidor-iot"><picture><source media="(max-width: 580px)" srcset="./assets/cloud-m.webp" /><img src="./assets/cloud.webp" width="100%" alt="Abrir la ficha del medidor de agua" /></picture></a></td>
-<td><a href="https://sebastian-p-c.github.io/#medidor-iot"><strong>Medidor de agua IoT</strong></a><br />Una ESP32-CAM lee el consumo y envía los datos a AWS. Primer lugar en el Desafío de Innovación Entel 5G.</td>
+<td width="32%"><a href="https://sebastian-p-c.github.io/#nmap-pretty"><picture><source media="(max-width: 580px)" srcset="./assets/network-m.webp" /><img src="./assets/network.webp" width="100%" alt="Abrir la ficha de nmap-pretty" /></picture></a></td>
+<td><a href="https://sebastian-p-c.github.io/#nmap-pretty"><strong>nmap-pretty</strong></a><br />Ordena los resultados de Nmap por puerto y servicio y los exporta a JSON.<br /><a href="https://github.com/Sebastian-p-c/nmap-pretty">Ver código Bash</a></td>
 </tr>
 <tr>
 <td width="32%"><a href="https://sebastian-p-c.github.io/#laboratorios-it-ot"><picture><source media="(max-width: 580px)" srcset="./assets/systems-m.webp" /><img src="./assets/systems.webp" width="100%" alt="Abrir la ficha de los laboratorios IT/OT" /></picture></a></td>
@@ -32,7 +32,7 @@ Estoy terminando **Ingeniería Informática en Duoc UC**, sede San Joaquín. Me 
 </tr>
 </table>
 
-Busco integrarme a un equipo de **ciberseguridad junior, SOC N1, infraestructura o automatización**. Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A1n-fernando-porma-campos/) o a [sebastianporma.campos@gmail.com](mailto:sebastianporma.campos@gmail.com).
+Busco un rol junior en **ciberseguridad, SOC N1, infraestructura o automatización**. Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A1n-fernando-porma-campos/) o a [sebastianporma.campos@gmail.com](mailto:sebastianporma.campos@gmail.com).
 
 <details>
 <summary><strong>Experiencia, tecnologías y certificaciones</strong></summary>
