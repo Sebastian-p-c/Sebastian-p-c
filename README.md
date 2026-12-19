@@ -57,20 +57,16 @@ Colaboré en tableros de seguimiento y automatización de procesos con Blue Pris
 
 ## Herramientas y tecnologías
 
-| Área | Experiencia y conocimientos |
-| :--- | :--- |
-| **Ciberseguridad** | Enumeración de servicios, análisis de vulnerabilidades, Nmap, diseño de CTF y análisis de phishing. Fundamentos SOC/SIEM y OWASP Top 10. |
-| **Infraestructura y redes** | Linux, Docker, virtualización, TCP/IP, DNS, HTTP/HTTPS y Modbus TCP. |
-| **Desarrollo y automatización** | Python, Bash, JavaScript, TypeScript, React, APIs REST, SQL, Git/GitHub, Blue Prism y Jira. |
-| **Cloud e IoT** | AWS IoT Core, Lambda, S3, DynamoDB, MQTT/TLS, ESP32, Raspberry Pi y Vercel. |
+- En **ciberseguridad** he trabajado en diseño de CTF, enumeración de servicios con Nmap y análisis de vulnerabilidades y phishing. Conozco los fundamentos de SOC, SIEM y OWASP Top 10.
+- Para mis **laboratorios de redes** uso Linux, Docker y virtualización. Trabajo con TCP/IP, DNS, HTTP/HTTPS y Modbus TCP.
+- En **desarrollo y automatización** uso Python, Bash, JavaScript, TypeScript, React, APIs REST, SQL, Git, GitHub, Blue Prism y Jira.
+- Mis proyectos de **nube e IoT** incluyen AWS IoT Core, Lambda, S3, DynamoDB, MQTT/TLS, ESP32, Raspberry Pi y Vercel.
 
 ## Tres primeros lugares
 
-| Reconocimiento | Trabajo destacado |
-| :--- | :--- |
-| **1.er lugar · ChronosCTF** | Competencia de ciberseguridad en Duoc UC, sede Apoquindo, con el equipo **DevSec**. |
-| **1.er lugar · Desafío de Innovación Entel 5G** | 4.º SummIT 5G con una solución de eficiencia hídrica y lectura inteligente de medidores. |
-| **1.er lugar · Botathon Duoc UC–Teletón** | Dashboard y automatización RPA con el equipo **Los 4 Fantásticos**. |
+- Con el equipo **DevSec** ganamos **ChronosCTF** en Duoc UC, sede Apoquindo.
+- Nuestro sistema de lectura inteligente de medidores de agua ganó el **Desafío de Innovación Entel 5G** en el 4.º SummIT 5G.
+- Con **Los 4 Fantásticos** ganamos la **Botathon Duoc UC–Teletón** con un tablero de seguimiento y automatización de procesos.
 
 ## Certificaciones y formación
 
