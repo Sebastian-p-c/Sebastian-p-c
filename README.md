@@ -1,73 +1,59 @@
-<picture>
-  <source media="(max-width: 1000px)" srcset="./assets/banner-planet-mobile.gif" />
-  <img src="./assets/banner-planet.gif" width="100%" alt="Hola, soy Sebastián Porma Campos. Nombre escrito letra por letra y planeta Tierra en rotación continua. Estudiante de Ingeniería Informática · Duoc UC. Ciberseguridad IT/OT · Linux · CTF · Automatización." />
-</picture>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 1000px)" srcset="./assets/network-mobile.png" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/network.png" />
-  <source media="(max-width: 1000px)" srcset="./assets/network-mobile.gif" />
-  <img src="./assets/network.gif" width="100%" alt="Linux · Redes · IT/OT · Seguridad. Conexiones animadas decorativas." />
-</picture>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 1000px)" srcset="./assets/dashboard-mobile.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/dashboard.svg" />
-  <source media="(max-width: 1000px)" srcset="./assets/dashboard-mobile-animated.svg" />
-  <img src="./assets/dashboard-animated.svg" width="100%" alt="Sobre mí: estudiante de Ingeniería Informática en Duoc UC. Tecnologías: Python, TypeScript, Bash, Linux, redes, Nmap, Docker, Git, React, PostgreSQL, AWS IoT y ESP32. Comunidad: CTF Llaitún, CITT, Cyb4Students y Voxti. Tres primeros lugares: ChronosCTF, Desafío de Innovación Entel 5G y Botathon Duoc UC–Teletón. Proyectos: nmap-pretty, medidor de agua IoT y laboratorios IT/OT. Busco oportunidades en ciberseguridad junior, SOC N1 o infraestructura. Lee la trayectoria completa más abajo." />
-</picture>
+<a href="https://sebastian-p-c.github.io/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 740px)" srcset="./assets/portafolio-mobile.png" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/portafolio.png" />
+    <source media="(max-width: 740px)" srcset="./assets/portafolio-mobile.webp" />
+    <img src="./assets/portafolio.webp" width="100%" alt="Ver el portafolio de Sebastián Porma Campos. Ciberseguridad IT/OT y automatización en Santiago de Chile." />
+  </picture>
+</a>
 
 <p align="center">
-  <a href="mailto:sebastianporma.campos@gmail.com"><img src="./assets/contact-animated.svg" height="34" alt="Contacto por correo" /></a>
-  <a href="https://www.linkedin.com/in/sebasti%C3%A1n-fernando-porma-campos/"><img src="./assets/linkedin-animated.svg" height="34" alt="LinkedIn" /></a>
-  <a href="https://github.com/Sebastian-p-c/nmap-pretty"><img src="./assets/nmap-pretty-animated.svg" height="34" alt="Ver nmap-pretty" /></a>
+  <a href="https://sebastian-p-c.github.io/"><strong>Portafolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://sebastian-p-c.github.io/#recorrido">Recorrido 3D</a> &nbsp;·&nbsp;
+  <a href="https://sebastian-p-c.github.io/#trayectoria">Trayectoria</a>
 </p>
 
-<p align="center"><sub>Santiago, Chile · <a href="mailto:sebastianporma.campos@gmail.com">sebastianporma.campos@gmail.com</a></sub></p>
+Estoy terminando **Ingeniería Informática en Duoc UC**, sede San Joaquín. Me interesa cómo se conectan el software y el mundo físico. Con mi equipo diseñé un medidor de agua conectado a la nube. En CTF Llaitún desarrollé escenarios para practicar ciberseguridad industrial.
 
-<details>
-<summary><strong>Trayectoria completa, proyectos y certificaciones</strong></summary>
-
-## Hola, soy Sebastián
-
-**Estudiante de Ingeniería Informática en Duoc UC, sede San Joaquín, en la etapa final de la carrera.** Mi foco está en la ciberseguridad IT/OT, el hacking ético en entornos autorizados y la automatización. Me gusta entender cómo funcionan los sistemas, construir laboratorios y compartir lo aprendido.
-
-He colaborado en ejercicios de simulación de infraestructura crítica de **CTF Llaitún**, desarrollado soluciones con **Linux, Docker, Raspberry Pi, ESP32 y AWS**, y realizado ayudantías en el **CITT de Duoc UC**, capacitando paso a paso a docentes y estudiantes.
-
-> **Busco una oportunidad laboral en ciberseguridad junior, SOC N1, infraestructura o automatización.** Me interesa aportar a un equipo de forma estable mientras finalizo mis estudios.
-
-## Experiencia aplicada
+## Proyectos
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3>01 · Ciberseguridad IT/OT</h3>
-<strong>CTF Llaitún · Colaboración técnica desde Duoc UC</strong>
-<p>Diseño e implementación de desafíos en ejercicios de simulación vinculados a CiberLab UC y el Ejército de Chile: OT Warrior, Water Shield y FIDAE.</p>
-<p>Entornos virtualizados, servicios vulnerables en laboratorios, Raspberry Pi, ESP32 y Modbus TCP.</p>
-</td>
-<td width="50%" valign="top">
-<h3>02 · Formación y comunidad</h3>
-<strong>Alumno ayudante · CITT, Duoc UC</strong>
-<p>Capacitación a docentes y estudiantes en ciberseguridad y hacking ético, con acompañamiento paso a paso en ejercicios prácticos.</p>
-<p>En <strong>Cyb4Students</strong>, creación de desafíos y apoyo en la plataforma e infraestructura de CTF All Stars 2026.</p>
-</td>
+<td width="32%"><a href="https://sebastian-p-c.github.io/#nmap-pretty"><picture><source media="(max-width: 580px)" srcset="./assets/network-m.webp" /><img src="./assets/network.webp" width="100%" alt="Abrir la ficha de nmap-pretty" /></picture></a></td>
+<td><a href="https://sebastian-p-c.github.io/#nmap-pretty"><strong>nmap-pretty</strong></a><br />Ordena los resultados de Nmap por puerto y servicio y los exporta a JSON.<br /><a href="https://github.com/Sebastian-p-c/nmap-pretty">Ver código Bash</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>03 · Desarrollo y seguridad</h3>
-<strong>VOXTI Tecnologías Labs SpA</strong>
-<p>Desarrollo de soluciones web con React, TypeScript, APIs REST y PostgreSQL/Supabase.</p>
-<p>Controles de seguridad de aplicaciones: MFA/TOTP, JWT, validación de entradas y protección CSRF. Colaboración en soluciones de atención telefónica con IA.</p>
-</td>
-<td width="50%" valign="top">
-<h3>04 · Automatización</h3>
-<strong>Voluntariado tecnológico · Teletón</strong>
-<p>Desarrollo colaborativo de dashboards y automatización de procesos con Blue Prism.</p>
-<p>Levantamiento de requerimientos, documentación técnica y coordinación de tareas con Jira.</p>
-</td>
+<td width="32%"><a href="https://sebastian-p-c.github.io/#medidor-iot"><picture><source media="(max-width: 580px)" srcset="./assets/cloud-m.webp" /><img src="./assets/cloud.webp" width="100%" alt="Abrir la ficha del medidor de agua" /></picture></a></td>
+<td><a href="https://sebastian-p-c.github.io/#medidor-iot"><strong>Medidor de agua IoT</strong></a><br />Una ESP32-CAM lee el consumo y envía los datos a AWS. Primer lugar en el Desafío de Innovación Entel 5G.</td>
+</tr>
+<tr>
+<td width="32%"><a href="https://sebastian-p-c.github.io/#laboratorios-it-ot"><picture><source media="(max-width: 580px)" srcset="./assets/systems-m.webp" /><img src="./assets/systems.webp" width="100%" alt="Abrir la ficha de los laboratorios IT/OT" /></picture></a></td>
+<td><a href="https://sebastian-p-c.github.io/#laboratorios-it-ot"><strong>Laboratorios IT/OT</strong></a><br />Desafíos con semáforos, redes virtuales y controladores Modbus TCP en entornos de práctica.</td>
 </tr>
 </table>
+
+Busco integrarme a un equipo de **ciberseguridad junior, SOC N1, infraestructura o automatización**. Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A1n-fernando-porma-campos/) o a [sebastianporma.campos@gmail.com](mailto:sebastianporma.campos@gmail.com).
+
+<details>
+<summary><strong>Experiencia, tecnologías y certificaciones</strong></summary>
+
+## Experiencia aplicada
+
+### CTF Llaitún · Colaboración técnica desde Duoc UC
+
+Colaboré en el diseño de desafíos para OT Warrior, Water Shield y FIDAE, ejercicios de simulación vinculados a CiberLab UC y el Ejército de Chile. Usamos entornos virtualizados, servicios de laboratorio, Raspberry Pi, ESP32 y Modbus TCP.
+
+### CITT de Duoc UC y Cyb4Students · Formación y comunidad
+
+Como alumno ayudante, guié a docentes y estudiantes en ejercicios de ciberseguridad y hacking ético en entornos autorizados. En [Cyb4Students](https://www.cyb4students.com/) he creado desafíos y colaborado en la plataforma e infraestructura de CTF All Stars 2026.
+
+### VOXTI Tecnologías Labs SpA · Desarrollo y seguridad
+
+Desarrollé soluciones web con React, TypeScript, APIs REST y PostgreSQL/Supabase. Trabajé en autenticación multifactor con TOTP, JWT, validación de entradas y protección CSRF. También colaboré en soluciones de atención telefónica con IA.
+
+### Teletón · Voluntariado tecnológico
+
+Colaboré en tableros de seguimiento y automatización de procesos con Blue Prism. Participé en el levantamiento de requisitos, la documentación técnica y la coordinación de tareas con Jira.
 
 ## Herramientas y tecnologías
 
@@ -78,23 +64,12 @@ He colaborado en ejercicios de simulación de infraestructura crítica de **CTF 
 | **Desarrollo y automatización** | Python, Bash, JavaScript, TypeScript, React, APIs REST, SQL, Git/GitHub, Blue Prism y Jira. |
 | **Cloud e IoT** | AWS IoT Core, Lambda, S3, DynamoDB, MQTT/TLS, ESP32, Raspberry Pi y Vercel. |
 
-## Proyectos destacados
-
-### [`nmap-pretty`](https://github.com/Sebastian-p-c/nmap-pretty) · Bash / Nmap
-Herramienta para estructurar y visualizar los resultados de Nmap por puerto, estado, protocolo y servicio, con exportación a JSON. Pensada para facilitar el análisis en laboratorios, auditorías autorizadas y CTF.
-
-### Medidor inteligente de agua · IoT / AWS
-Prototipo con ESP32-CAM, MQTT sobre TLS, AWS IoT Core y Lambda; almacenamiento de imágenes y lecturas en S3/DynamoDB y reconocimiento de texto para automatizar la lectura de medidores.
-
-### Desafíos de infraestructura crítica · IT/OT / Laboratorios
-Escenarios de entrenamiento con Modbus TCP, semáforos, dispositivos embebidos, Docker y entornos virtualizados. Enfoque en la relación entre ciberseguridad y sistemas físicos, dentro de ejercicios controlados.
-
 ## Tres primeros lugares
 
 | Reconocimiento | Trabajo destacado |
 | :--- | :--- |
 | **1.er lugar · ChronosCTF** | Competencia de ciberseguridad en Duoc UC, sede Apoquindo, con el equipo **DevSec**. |
-| **1.er lugar · Desafío de Innovación Entel 5G** | 4.º SummIT 5G: solución de eficiencia hídrica y lectura inteligente de medidores. |
+| **1.er lugar · Desafío de Innovación Entel 5G** | 4.º SummIT 5G con una solución de eficiencia hídrica y lectura inteligente de medidores. |
 | **1.er lugar · Botathon Duoc UC–Teletón** | Dashboard y automatización RPA con el equipo **Los 4 Fantásticos**. |
 
 ## Certificaciones y formación
@@ -104,10 +79,7 @@ Escenarios de entrenamiento con Modbus TCP, semáforos, dispositivos embebidos, 
 - **Phishing Analyzer** — LetsDefend.
 - **Administración de Servidores Linux: Manejo de Recursos** — Platzi.
 
-## Conversemos
-
-**Santiago, Chile** · [sebastianporma.campos@gmail.com](mailto:sebastianporma.campos@gmail.com)  
-[LinkedIn](https://www.linkedin.com/in/sebasti%C3%A1n-fernando-porma-campos/) · [Proyecto público: nmap-pretty](https://github.com/Sebastian-p-c/nmap-pretty)
+[Ver las 33 tecnologías en mi portafolio](https://sebastian-p-c.github.io/#tecnologias)
 
 </details>
 
@@ -115,10 +87,11 @@ Escenarios de entrenamiento con Modbus TCP, semáforos, dispositivos embebidos, 
   <source media="(prefers-reduced-motion: reduce) and (max-width: 1000px)" srcset="./assets/terminal-mobile.png" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-v2.png" />
   <source media="(max-width: 1000px)" srcset="./assets/terminal-mobile.gif" />
-  <img src="./assets/terminal-v2.gif" width="100%" alt="Terminal animada: Sebastián Porma Campos. Estudiante de Ingeniería Informática, Duoc UC. Ciberseguridad IT/OT, Linux, CTF y automatización. Aprender. Construir. Proteger." />
+  <img src="./assets/terminal-v2.gif" width="100%" alt="Terminal de Sebastián Porma Campos. Estudiante de Ingeniería Informática, Duoc UC. Ciberseguridad IT/OT, Linux, CTF y automatización. Aprender. Construir. Proteger." />
 </picture>
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/dragon-poster.png" />
   <source media="(max-width: 1000px)" srcset="./assets/dragon-tech-mobile.gif" />
   <img src="./assets/dragon-tech.gif" width="100%" alt="Dragón tecnológico de armadura oscura y circuitos verde menta, con alas y cola en movimiento sobre una plataforma holográfica. Animación en bucle continuo." />
 </picture>
