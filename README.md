@@ -9,7 +9,8 @@
 
 <p align="center">
   <a href="https://sebastian-p-c.github.io/"><strong>Portafolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://sebastian-p-c.github.io/#recorrido">Recorrido 3D</a> &nbsp;·&nbsp;
+  <a href="https://sebastian-p-c.github.io/#proyectos">Vuelo 3D</a> &nbsp;·&nbsp;
+  <a href="https://sebastian-p-c.github.io/#recorrido">Vídeo de 24 s</a> &nbsp;·&nbsp;
   <a href="https://sebastian-p-c.github.io/#trayectoria">Trayectoria</a>
 </p>
 
